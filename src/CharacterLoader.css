@@ -1,0 +1,192 @@
+/* CharacterLoader.css */
+
+.character-loader-container {
+    padding: 2rem 1rem;
+    max-width: 1400px;
+}
+
+/* Header Section */
+.header-section {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    padding: 2rem 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.main-title {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.star-wars-text {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #FFE81F;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    letter-spacing: 0.1em;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #ffffff;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+}
+
+/* Controls Section */
+.controls-section {
+    margin-bottom: 2rem;
+}
+
+.load-button {
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+}
+
+.load-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 193, 7, 0.4);
+}
+
+.load-button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.search-input-group {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.search-input-group .input-group-text {
+    background-color: #667eea;
+    color: white;
+    border: none;
+    padding: 0.75rem 1rem;
+}
+
+.search-input {
+    border: none;
+    padding: 0.75rem 1rem;
+    font-size: 1.1rem;
+}
+
+.search-input:focus {
+    box-shadow: none;
+    border-color: #667eea;
+}
+
+/* Results Info */
+.results-info {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.results-info p {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* Character Cards */
+.characters-grid {
+    margin-top: 1.5rem;
+}
+
+.character-card {
+    border: none;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    overflow: hidden;
+}
+
+.character-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+.character-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #667eea;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.character-details {
+    font-size: 0.95rem;
+    color: #495057;
+}
+
+.detail-item {
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    padding: 0.3rem 0;
+}
+
+.detail-item i {
+    color: #667eea;
+    font-size: 1.1rem;
+}
+
+.detail-item strong {
+    color: #343a40;
+    margin-right: 0.3rem;
+}
+
+/* No Results */
+.no-results {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: #6c757d;
+}
+
+.no-results p {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .star-wars-text {
+        font-size: 2rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+    
+    .character-loader-container {
+        padding: 1rem 0.5rem;
+    }
+    
+    .header-section {
+        padding: 1.5rem 1rem;
+        margin-bottom: 1.5rem;
+    }
+}
+
+/* Loading Animation */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.load-button:disabled {
+    animation: pulse 1.5s ease-in-out infinite;
+}

@@ -1,3 +1,62 @@
+# Star Wars Characters – React + Bootstrap
+
+Aplicación de ejemplo creada con Create React App que consume la API pública de Star Wars (SWAPI) para listar personajes con búsqueda en tiempo real, orden alfabético y una interfaz moderna con Bootstrap.
+
+## 🚀 Características
+
+- **Búsqueda en tiempo real** mientras escribes.
+- **Orden alfabético** de resultados y del listado completo.
+- **Carga de todos los personajes** (no solo 10, paginación manejada automáticamente).
+- **UI moderna** con Bootstrap 5 y Bootstrap Icons.
+- **Diseño responsive** con tarjetas y grid.
+
+## 📦 Requisitos
+
+- Node.js 16+ (recomendado 18 LTS o superior)
+- npm 8+
+
+## 🔧 Clonación e Instalación
+
+```bash
+git clone https://github.com/RonaldoMeza/Ajax-React-API.git
+cd Ajax-React-API
+npm install
+```
+
+Si ya tienes el proyecto local (por ejemplo, entregado por la institución), entra a la carpeta `ajax-react-lab` y ejecuta `npm install`.
+
+## ▶️ Ejecución en Desarrollo
+
+```bash
+npm start
+```
+
+Abre http://localhost:3000 en tu navegador. El servidor de desarrollo se recarga al guardar cambios.
+
+## 🧪 Scripts útiles
+
+- `npm start`: inicia el modo desarrollo.
+- `npm test`: corre pruebas en modo watch.
+- `npm run build`: genera build de producción en la carpeta `build`.
+
+## 🛠️ Tecnologías y Librerías
+
+- React 19 (CRA)
+- axios
+- Bootstrap 5 y react-bootstrap
+- Bootstrap Icons (vía CDN en `App.css`)
+
+## 📁 Estructura relevante
+
+- `src/CharacterLoader.js`: componente principal con carga, búsqueda y orden.
+- `src/CharacterLoader.css`: estilos personalizados de la vista.
+- `src/index.js`: importa estilos de Bootstrap.
+- `src/App.css`: estilos globales y carga de Bootstrap Icons.
+
+---
+
+> A continuación se mantiene el contenido original de Create React App por referencia.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
